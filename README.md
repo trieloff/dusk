@@ -1,5 +1,7 @@
 # dusk
 
+![A lamplighter on a ladder dims a giant display in an evening street](https://raw.githubusercontent.com/trieloff/dusk/main/docs/hero.webp)
+
 Dark mode and display brightness from the room's light, learned from you.
 
 **Dusk.app** sits in the menu bar. Click it and it switches between light and
